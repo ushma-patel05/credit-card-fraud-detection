@@ -23,11 +23,18 @@ Matplotlib, Seaborn, Streamlit, Joblib
 1. Logistic Regression
 2. Random Forest Classifier
 
-## Dataset
-Kaggle Credit Card Fraud Detection Dataset:
+## Dataset Setup
+
+The dataset is not included in this repository
+because of its large file size.
+
+Download it from Kaggle:
 https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
-Download creditcard.csv and place it inside the data folder.
+After downloading, extract creditcard.csv
+and place it inside:
+
+data/creditcard.csv
 
 ## How to Run
 
@@ -53,15 +60,3 @@ streamlit run app.py
 This project is developed for educational
 and demonstration purposes only.
 
-## Dataset Setup
-
-The dataset is not included in this repository
-because of its large file size.
-
-Download it from Kaggle:
-https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
-
-After downloading, extract creditcard.csv
-and place it inside:
-
-data/creditcard.csv
